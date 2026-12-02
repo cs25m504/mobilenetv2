@@ -11,7 +11,7 @@ Custom post-training quantization and sub-byte bit-packing pipeline implemented 
 ```text
 mobilenetv2/
 ├── checkpoints/              
-	├──baseline_curves.png		 	  # Loss & accuracy curve
+	├──baseline_curves.png		 	# Loss & accuracy curve
 	├──baseline_mobilenetv2.pth		# Baseline Model
 ├── model.py              			# CIFAR-10 adapted MobileNet-v2 (modified early strides for 32x32 input)
 ├── dataset.py            			# CIFAR-10 dataloaders, augmentation pipeline, and normalization
