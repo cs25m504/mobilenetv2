@@ -1,4 +1,3 @@
-%%writefile test.py
 import argparse
 import copy
 import os
