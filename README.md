@@ -10,15 +10,18 @@ Custom post-training quantization and sub-byte bit-packing pipeline implemented 
 
 ```text
 mobilenetv2/
-├── model.py              # CIFAR-10 adapted MobileNet-v2 (modified early strides for 32x32 input)
-├── dataset.py            # CIFAR-10 dataloaders, augmentation pipeline, and normalization
-├── train.py              # Baseline FP32 training script with Cosine Annealing & checkpointing
-├── compress.py           # Custom per-channel weight & dynamic activation quantization + bit-packing
-├── memory_profiler.py    # Exact in-memory RAM/VRAM profiler (weights, metadata, and activations)
-├── test.py               # CLI evaluation script for compressed models + Weights & Biases logging
-├── utils.py              # Deterministic seeding, Top-1 accuracy evaluation, and curve plotting
-├── requirements.txt      # Pinned Python dependencies
-└── README.md             # Project documentation and reproduction instructions
+├── checkpoints/              
+	├──baseline_curves.png		 	  # Loss & accuracy curve
+	├──baseline_mobilenetv2.pth		# Baseline Model
+├── model.py              			# CIFAR-10 adapted MobileNet-v2 (modified early strides for 32x32 input)
+├── dataset.py            			# CIFAR-10 dataloaders, augmentation pipeline, and normalization
+├── train.py              			# Baseline FP32 training script with Cosine Annealing & checkpointing
+├── compress.py           			# Custom per-channel weight & dynamic activation quantization + bit-packing
+├── memory_profiler.py    			# Exact in-memory RAM/VRAM profiler (weights, metadata, and activations)
+├── test.py               			# CLI evaluation script for compressed models + Weights & Biases logging
+├── utils.py              			# Deterministic seeding, Top-1 accuracy evaluation, and curve plotting
+├── requirements.txt      			# Pinned Python dependencies
+└── README.md             			# Project documentation and reproduction instructions
 ```
 
 ---
