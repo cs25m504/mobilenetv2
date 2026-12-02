@@ -20,6 +20,7 @@ mobilenetv2/
 ├── memory_profiler.py    			# Exact in-memory RAM/VRAM profiler (weights, metadata, and activations)
 ├── test.py               			# CLI evaluation script for compressed models + Weights & Biases logging
 ├── utils.py              			# Deterministic seeding, Top-1 accuracy evaluation, and curve plotting
+├── verify.py              			# To re-verify the Top-1 accuracy value
 ├── requirements.txt      			# Pinned Python dependencies
 └── README.md             			# Project documentation and reproduction instructions
 ```
